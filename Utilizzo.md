@@ -239,7 +239,7 @@ In ogni caso, è possibile disattivare la modalità di debug in qualsiasi moment
 ##### [[ ! ] Questa pagina è un rip-off del README pubblico del progetto](https://github.com/v1enna/moto-db/blob/master/README.md)
 
 # Problemi frequenti
-### Su Eclipse, alcuni caratteri (_frecce, asterischi, apici_) non si visualizzano correttamente.
+### Su Eclipse, alcuni caratteri (_frecce, asterischi, apici_) non si visualizzano correttamente
 
 Seguire [questo tutorial](https://stackoverflow.com/questions/9180981/how-to-support-utf-8-encoding-in-eclipse) per cambiare l'encoding dei caratteri. Non è un problema di MotoDB, ma di Eclipse.
 
