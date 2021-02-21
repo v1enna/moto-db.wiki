@@ -1,3 +1,0 @@
-# Problemi comuni
-
-To-do
