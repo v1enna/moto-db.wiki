@@ -66,3 +66,5 @@ SELECT id FROM example_table WHERE nome = \"{Nome}\" AND cognome = \"{Cognome}\"
 # Svuota la tabella d'esempio.
 DELETE FROM example_table
 ```
+
+In modo del tutto analogo a come è stata inizializzata questa demo, è possibile riprodurre gli stessi risultati sulla propria realtà d'interesse, a patto che si abbiano già le query delle operazioni e gli script di creazione e popolamento del database.
