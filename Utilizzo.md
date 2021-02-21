@@ -182,7 +182,7 @@ Un **Alias** è un valore richiesto in input. Poniamo una casistica comune:
 - `studenti` e `classi` sono collegate, e cioè che `anno` e `sezione` in una generica tupla di studente si riferiscano effettivamente ad una tupla esistente in `classi`
 - La tabella `studenti` ha come campi `matricola`, `nome`, `cognome`, `sezione`, `anno`
 
-La query richiesta sarà dunque `"SELECT * FROM studenti WHERE sezione = InputUtente1 AND anno = InputUtente2`.
+La query richiesta sarà dunque `"SELECT * FROM studenti WHERE sezione = InputUtente1 AND anno = InputUtente2`".
 
 Il senso del programma è proprio questo: **lanciare delle query in funzione di determinati dati in input da parte dell'utente**. 
 Ora, **MotoDB utilizza gli *Alias* per determinare cosa sarà richiesto all'utente**. La logica di parsing si occuperà di generare gli input e la query; ciò che è richiesto all'utente è di sostituire i valori che vuole vengano richiesti all'utente con degli Alias.
