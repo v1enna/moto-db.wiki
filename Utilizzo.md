@@ -239,7 +239,7 @@ In ogni caso, è possibile disattivare la modalità di debug in qualsiasi moment
 ##### [[ ! ] Questa pagina è un rip-off del README pubblico del progetto](https://github.com/v1enna/moto-db/blob/master/README.md)
 
 # Problemi frequenti
-### Su Eclipse, alcuni caratteri (_frecce, asterischi, apici_) non si visualizzano correttamente
+### Su Eclipse, alcuni simboli (_frecce, asterischi, apici_) non si visualizzano correttamente
 
 Seguire [questo tutorial](https://stackoverflow.com/questions/9180981/how-to-support-utf-8-encoding-in-eclipse) per cambiare l'encoding dei caratteri. Non è un problema di MotoDB, ma di Eclipse.
 
@@ -247,4 +247,6 @@ Seguire [questo tutorial](https://stackoverflow.com/questions/9180981/how-to-sup
 
 **Assicurarsi di aver creato un utente** nello script di creazione del database. Questa è una operazione che prescinde da MotoDB e dorebbe essere integrata nei file SQL a prescindere dall'utilizzo o meno di questo software. Nel file di configurazione, non si usino i dati dell'utente di _root_, ma sfrutta le credenziali dell'utente che hai creato. Nota, inoltre, che questo utente deve avere tutti i permessi necessari per l'accesso al database. In caso di dubbio, si invita a consultare la sezione della documentazione riguardante la [demo](https://github.com/v1enna/moto-db/wiki/Demo).
 
+### I caratteri non si visualizzano correttamente
 
+MotoDB utilizza [Open Sans](https://fonts.google.com/specimen/Open+Sans) e [Inconsolata](https://fonts.google.com/specimen/Inconsolata?preview.text_type=custom). Per visualizzare correttamente le stampe, è necessario che entrambi i font siano installati sul computer.
