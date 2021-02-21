@@ -1,4 +1,4 @@
-# Dizionario delle impostazioni
+# [Indice](https://github.com/v1enna/moto-db/wiki) ⮊ Dizionario delle impostazioni
 
 Questa tabella contiene i nomi e i valori predefiniti di tutte le impostazioni personalizzabili del software. Chiaramente, un utente esperto potrebbe anche alterare direttamente il sorgente, ma si suggerisce di limitarsi a modificare solo le opzioni proposte di seguito.
 
