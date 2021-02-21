@@ -1,4 +1,4 @@
-# Configurazione
+# Dizionario delle impostazioni
 
 | Impostazione | Valore di default |
 | --- | --- |
