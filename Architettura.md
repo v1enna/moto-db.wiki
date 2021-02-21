@@ -2,7 +2,7 @@
 
 MotoDB è strutturato in modo tale che **ogni componente sia più o meno indipendente dagli altri**, e che **i singoli sistemi interagiscano fra di loro in modo ordinato e coerente**. Tutti i sistemi per la quale è prevista un'interazione multisistemica sono chiamati **`Actor(s)`** (o _Attori_). Un `Actor`, in sostanza, è una classe pubblica, talvolta evocabile staticamente, che invia o riceve informazioni da altri `Actor(s)`. Un `Actor`, per essere tale, deve inviare e ricevere informazioni. Si intende sottolineare questo passaggio: un attore non può _soltanto_ ricevere, o _soltanto_ inviare, informazioni. Deve fare entrambe le cose, obbligatoriamente.
 
-Da questo tipo di astrazione è facilmente intuibile del perchè - ad esempio - la masterclass `App`, che permette di avviare il software, non sia un Actor: infatti, **la classe `App` si limita ad inviare informazioni**, ed in particolare avvia l'hub di MotoDB -- e nient'altro. `App`, dunque, non riceve alcuna informazione, ma si limita a pingare un'altra classe in un pacchetto diverso, segnalando di eseguire la routine di avvio (connessione al database, creazione delle interfacce grafiche e via dicendo). 
+Da questo tipo di astrazione è facilmente intuibile del perchè - ad esempio - la masterclass `App`, che permette di avviare il software, non sia un `Actor`: infatti, **la classe `App` si limita ad inviare informazioni**, ed in particolare avvia l'hub di MotoDB -- e nient'altro. `App`, dunque, non riceve alcuna informazione, ma si limita a pingare un'altra classe in un pacchetto diverso, segnalando di eseguire la routine di avvio (connessione al database, creazione delle interfacce grafiche e via dicendo). 
 
 
 ![Arch](https://i.gyazo.com/ceb6a46fb8e3de29d174e930fdbe987e.png)
