@@ -1,12 +1,14 @@
 # Dizionario delle impostazioni
 
+Questa tabella contiene i nomi e i valori predefiniti di tutte le impostazioni personalizzabili del software. Chiaramente, un utente esperto potrebbe anche alterare direttamente il sorgente, ma si suggerisce di limitarsi a modificare solo le opzioni proposte di seguito.
+
 | Impostazione | Valore di default |
 | --- | --- |
 | ` PROJECT_NAME ` | ` "Il mio progetto"` | 
 | ` DB_NAME ` | ` "example_database"` | 
 | ` DB_USERNAME ` | ` "example_username"` | 
 | ` DB_PASSWORD ` | ` "example_password"` | 
-| ` Operations ` | ` something` | 
+| ` Operations ` | `new ArrayList<Operation>(Arrays.asList( .. new Operation() ..));` | 
 | ` DEBUG_MODE ` | ` true` | 
 | ` DEFAULT_FONT ` | ` "Open Sans"` | 
 | ` DEFAULT_FONT_COLOR ` | ` "#FFFFFF"` | 
