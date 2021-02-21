@@ -39,4 +39,6 @@ L'idea di suddividere la definizione degli attori (_models_), le interfacce graf
 
 L'architettura di MotoDB non è perfetta ed anzi fa acqua da tutte le parti, ma è stata pensata (_in molta fretta_) per essere una soluzione **stabile** e soprattutto **scalabile**: qualsiasi progetto, **a prescindere dalla complessità e dal numero di operazioni richieste**, può sfruttare MotoDB per realizzare l'applicativo Java richiesto. Ovviamente, sta allo studente capire se questo software fa o meno al caso suo.
 
+La falla logica più evidente è lo scorpamento di `DebugFormat` da `DebugViewer`. Il `MainViewer` include un suo formattatore interno senza dover ricorrere a classi esterni, il che ha assolutamente senso per come il software è stato pensato. E' molto probabile che `DebugFormat` sarà integrato nel suo viewer nelle successive versioni di MotoDB.
+
 In ogni caso, questa architettura è ampiamente migliorabile sotto quasi tutti i punti di vista. L'idea degli attori è funzionale e sensata, ma non è stata implementata nel modo migliore possibile. Probabilmente, tutti gli attori dovrebbero ricevere e inviare informazioni solo ed esclusivamente al centralino del software, e cioè `MotoDB`. Allo stato attuale, tutti possono inviare qualsiasi tipo di informazioni agli altri sistemi, e probabilmente ciò potrebbe causare inefficienza e problemi a lungo termine.
