@@ -1,5 +1,4 @@
 # MotoDB Wiki
-## Indice dei contenuti
 
 - Cos'è MotoDB
 - Installazione
