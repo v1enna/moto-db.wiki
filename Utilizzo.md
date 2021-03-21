@@ -245,7 +245,7 @@ Seguire [questo tutorial](https://stackoverflow.com/questions/9180981/how-to-sup
 
 ### Impossibile connettersi al database
 
-**Assicurarsi di aver creato un utente** nello script di creazione del database. Questa è una operazione che prescinde da MotoDB e dorebbe essere integrata nei file SQL a prescindere dall'utilizzo o meno di questo software. Nel file di configurazione, non si usino i dati dell'utente di _root_, ma sfrutta le credenziali dell'utente che hai creato. Nota, inoltre, che questo utente deve avere tutti i permessi necessari per l'accesso al database. In caso di dubbio, si invita a consultare la sezione della documentazione riguardante la [demo](https://github.com/v1enna/moto-db/wiki/Demo).
+**Assicurarsi di aver creato un utente** nello script di creazione del database. Questa è una operazione che prescinde da MotoDB e dovrebbe essere integrata nei file SQL a prescindere dall'utilizzo o meno di questo software. Nel file di configurazione, non si usino i dati dell'utente di _root_, ma sfrutta le credenziali dell'utente che hai creato. Nota, inoltre, che questo utente deve avere tutti i permessi necessari per l'accesso al database. In caso di dubbio, si invita a consultare la sezione della documentazione riguardante la [demo](https://github.com/v1enna/moto-db/wiki/Demo).
 
 ### I caratteri non si visualizzano correttamente
 
